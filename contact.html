@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <link rel="stylesheet" href="Home.css" />
+    <link rel="stylesheet" href="contact.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Butcherman&family=Qwitcher+Grypen:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      h3 {
+        color: dimgray;
+        font-family: Arial, sans-serif;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="main-container">
+      <header>
+        <h1 class="butcherman-regular">CSS Basics & Core Concepts</h1>
+      </header>
+
+      <nav>
+        <a href="Home.html">Home</a>
+        <a href="About.html">About</a>
+        <a href="Profile.html">Profile</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="form-content">
+        <div class="form-container">
+          <div>
+            <form action="#" method="">
+              <h3>Contact Detail</h3>
+
+              <label for="name">Name:</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Enter your name"
+                required
+              />
+
+              <label for="email">Email:</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Enter your email"
+                required
+              />
+
+              <label for="number">Phone Number:</label>
+              <input
+                type="tel"
+                id="number"
+                name="number"
+                placeholder="Enter your phone number"
+                required
+              />
+
+              <label for="message">Message:</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="3"
+                placeholder="Enter your message"
+                required
+              ></textarea>
+
+              <button type="submit">Send</button>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <footer>
+        <p>&copy; 2025 CSS Basics. All rights reserved.</p>
+      </footer>
+    </div>
+  </body>
+</html>

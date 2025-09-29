@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Butcherman&family=Qwitcher+Grypen:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="Home.css" />
+
+    <style>
+      h3 {
+        color: dimgray;
+        font-family: Arial, sans-serif;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="main-container">
+      <header>
+        <h1 class="butcherman-regular">CSS Basics & Core Concepts</h1>
+      </header>
+
+      <nav>
+        <a href="Home.html">Home</a>
+        <a href="About.html">About</a>
+        <a href="Profile.html">Profile</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="content">
+        <h3>What is CSS?</h3>
+        <p style="line-height: 1.5">
+          CSS, or <q style="color: black"> Cascading Style Sheets </q>, is a
+          styling language used to describe the presentation of a web page
+          written in HTML or XML.
+          <span
+            >It dictates how elements are displayed on screen, paper, or in
+            other media, controlling aspects like colors, fonts, layout, and
+            spacing.</span
+          >
+          CSS separates the content (HTML) from its visual presentation,
+          allowing for greater flexibility, maintainability, and consistency
+          across multiple web pages.
+        </p>
+
+        <h3>CSS Syntax & Selectors:</h3>
+        <p>A CSS rule set consists of a selector and a declaration block.</p>
+        <p>
+          <b>Selector:</b> The selector points to the HTML element(s) you want
+          to style. Examples include:
+        </p>
+        <ul>
+          <li>
+            <b>Element selectors:</b> <mark>h1, p, div</mark> (selects all
+            elements of that type).
+          </li>
+          <li>
+            <b>ID selectors:</b> <mark>#header</mark> (selects the element with
+            the specified ID).
+          </li>
+          <li>
+            <b>Class selectors:</b> <mark>.highlight</mark> (selects all
+            elements with the specified class).
+          </li>
+
+          <li>
+            <b>Combinator selectors:</b> Combine simple selectors to select
+            elements based on relationships (e.g., <mark>div p</mark> selects
+            all <mark>&lt;p&gt;</mark> elements inside a
+            <mark>&lt;div&gt;</mark>).
+          </li>
+
+          <li>
+            <b>Pseudo-class selectors:</b> Select elements based on a certain
+            state (e.g., <mark>:hover</mark> for when a mouse hovers over an
+            element).
+          </li>
+
+          <li>
+            <b>Pseudo-elements selectors:</b> Select and style a part of an
+            element (e.g., <mark>::first-line</mark> for the first line of
+            text).
+          </li>
+        </ul>
+      </div>
+
+      <div class="content">
+        <h3>Inline, Internal, and External CSS:</h3>
+        <p>CSS can be applied to HTML documents using three methods:</p>
+        <ul>
+          <li>
+            <b>Inline CSS:</b> Applied directly to an individual HTML element
+            using the <mark>style</mark> attribute.
+          </li>
+          <li>
+            <b>Internal CSS:</b> Defined within a <mark>&lt;style&gt;</mark> tag
+            in the <mark>&lt;head&gt;</mark> section of an HTML document,
+            affecting only that specific page.
+          </li>
+          <li>
+            <b>External CSS:</b> Stored in a separate <mark>.css</mark> file and
+            linked to the HTML document using the <mark>&lt;link&gt;</mark> tag
+            in the <mark>&lt;head&gt;</mark> section. This allows for consistent
+            styling across multiple web pages.
+          </li>
+        </ul>
+      </div>
+
+      <div class="content">
+        <div class="card">
+          <h3>CSS Box Model:</h3>
+          <div>
+            <h4>Border:</h4>
+            <p>
+              This surrounds the padding and content, acting as a visual
+              boundary for the element.
+            </p>
+            <ul>
+              <li>
+                Border Styles: Common styles include solid, dashed, dotted,
+                double, groove, ridge, inset, and outset.
+              </li>
+              <li>
+                Border Widths: The thickness of the border can be specified
+                using units like px, em, or keywords like thin, medium, thick.
+              </li>
+              <li>
+                Border Radius: The border-radius property allows for rounded
+                corners. It can be applied uniformly or individually to each
+                corner (e.g., border-top-left-radius).
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="card">
+          <h3>box-sizing:</h3>
+
+          <div class="box">
+            <div>
+              <h4>content-box (default):</h4>
+              <p>
+                The width and height properties only refer to the content area.
+                Padding and borders are added outside of this defined width and
+                height, increasing the overall size of the element.
+              </p>
+            </div>
+            <div>
+              <h4>border-box:</h4>
+              <p>
+                The width and height properties include the content, padding,
+                and border. This means that padding and borders are incorporated
+                within the specified width and height, making it easier to
+                control the overall dimensions of elements, especially in
+                responsive layouts.
+              </p>
+            </div>
+            <div>
+              <h4>border-box:</h4>
+              <p>
+                The width and height properties include the content, padding,
+                and border. This means that padding and borders are incorporated
+                within the specified width and height, making it easier to
+                control the overall dimensions of elements, especially in
+                responsive layouts.
+              </p>
+            </div>
+            <div>
+              <h4>border-box:</h4>
+              <p>
+                The width and height properties include the content, padding,
+                and border. This means that padding and borders are incorporated
+                within the specified width and height, making it easier to
+                control the overall dimensions of elements, especially in
+                responsive layouts.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="position">
+          <h3>Display & Positioning</h3>
+          <h4>Relative Position</h4>
+          <p>
+            CSS provides various display properties to control how elements are
+            rendered on the page. Common display values include:
+          </p>
+
+          <h4>Absolute Position</h4>
+          <p>
+            Elements with absolute positioning are removed from the normal
+            document flow and positioned relative to their nearest positioned
+            ancestor.
+          </p>
+
+          <h4>Fixed Position</h4>
+          <p>
+            Elements with fixed positioning are removed from the normal document
+            flow and positioned relative to the viewport. This means they stay
+            in the same place even when the page is scrolled.
+          </p>
+
+          <h4>Sticky Position</h4>
+          <p>This value combines aspects of relative and fixed positioning.</p>
+          <p>
+            An element with sticky positioning behaves like a relative element
+            until it reaches a specified scroll position, at which point it
+            becomes fixed.
+          </p>
+
+          <div class="relative">
+            <div class="button">
+              <button>Click Me</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <footer>
+        <p>&copy; 2025 CSS Basics. All rights reserved.</p>
+      </footer>
+    </div>
+  </body>
+</html>

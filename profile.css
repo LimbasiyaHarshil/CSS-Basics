@@ -1,0 +1,31 @@
+.profile-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.profile-card {
+    flex: 0 1 calc(30% - 20px);
+    background-color: rgb(220, 221, 223);
+    border: 2px solid dimgray;
+    border-radius: 25px;
+    padding: 10px;
+    margin: 10px;
+    text-align: center;
+}
+
+.profile-card hr {
+    border: 1px solid dimgray;
+}
+
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.profile-img img {
+    width: 100%;
+    height: auto;
+}

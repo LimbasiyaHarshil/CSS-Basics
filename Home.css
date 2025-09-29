@@ -1,0 +1,177 @@
+@media screen and (max-width: 768px) {
+    .main-container {
+        width: 100%;
+        margin: 0;
+        padding: 0;
+    }
+}
+
+@media screen and (max-width: 575px) {
+    .box {
+        flex-wrap: wrap;
+    }
+}
+
+.main-container {
+    width: auto;
+    background-color: rgb(239, 235, 235);
+    margin: 10px;
+    margin-top: 0px;
+    position: relative;
+}   
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+
+header h1 {
+    text-align: center;
+    background-color: rgb(41, 39, 39);
+    color: #fff;
+    padding: 1rem; /* 16px */
+    margin-bottom: 0px;
+    font-size: 1.875em; /* 30px */
+    font-family: "Butcherman", system-ui;
+    font-weight: 600;
+}
+
+header h1:hover {
+    text-transform: uppercase;
+}
+
+footer {
+    text-align: center;
+    background-color: rgb(41, 39, 39);
+    color: #fff;
+    padding: 15px;
+    position: sticky;
+    bottom: 0;
+}
+
+nav {
+    background-color: hsl(0, 0%, 50%);
+    /* background-color: rgb(132, 129, 129); */
+    /* padding: 10px; */
+    /* padding: 1rem; */
+    padding: 1em;
+}
+
+nav a {
+    text-align: left;
+    color: #fff;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 700;
+    padding: 10px;
+    transition: color 2s, background-color 2s;
+}
+
+nav a:hover {
+    background-color: white;
+    color: black;
+}
+
+nav a:active {
+    outline: 2px solid tan;
+    color: white;
+}
+
+.content {
+    margin: 20px;
+    color: dimgray;
+}
+
+.content p {
+    font-style: normal;
+    font-size: 15px;
+}
+
+.content p span {
+    display: block;
+}
+
+.content ul li mark{
+    background-color: lightblue;
+    font-size: small;
+}
+
+.card {
+    width: auto;
+    background-color: rgb(87, 126, 127);
+    padding: 10px;
+    border: 5px solid dimgray;
+}
+
+.card h3 {
+    color: black;
+    text-align: center;
+}
+
+.card div {
+    width: auto;
+    color: black;
+    background-color: beige;
+    border: 5px solid dimgray;
+    border-radius: 25px;
+    padding: 10px;
+    margin: 5px;
+}
+
+.card div:hover {
+    transform: scale(1.02);
+}
+
+/* box display flex */
+.box {
+    display: flex;
+}
+
+.box div:hover {
+    background-color: lightgray;
+    color: black;
+    border: 5px dotted black;
+    transform: rotate(5deg);
+}
+
+.position {
+    width: auto;
+    height: auto;
+    border: 2px solid dimgray;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.position h3 {
+    text-align: center;
+}
+
+.relative {
+    position: relative;
+    width: auto;
+    height: 10px;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.button {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    margin: 5px;
+}
+
+.button button {
+    padding: 5px;
+    font-size: 15px;
+    width: 100px;
+    border: 2px solid dimgray;
+    border-radius: 8px;
+    outline-color: dimgray;
+}
+
+.button button:hover {
+    background-color: dimgray;
+    color: white;
+} 
